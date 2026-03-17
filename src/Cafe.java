@@ -8,8 +8,10 @@ public class Cafe {
         this.precio = precio;
     }
     public void mostrarTicket(){
+        System.out.println("=== ticket de compra ===");
         System.out.println("Nombre del cafe: "+nombre);
         System.out.println("Tamaño del cafe: "+tamano);
         System.out.println("Precio del cafe: "+precio);
+        System.out.println("==============================");
     }
 }
